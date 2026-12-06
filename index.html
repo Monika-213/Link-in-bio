@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aarav Sharma | Links</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background: linear-gradient(135deg, #090d16, #111827);
+      color: #f8fafc;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 420px;
+      text-align: center;
+    }
+
+    .avatar {
+      width: 110px;
+      height: 110px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #10b981;
+      margin-bottom: 16px;
+      background-color: #1f2937;
+    }
+
+    h1 {
+      font-size: 1.5rem;
+      margin-bottom: 8px;
+    }
+
+    .bio {
+      font-size: 0.95rem;
+      color: #9ca3af;
+      margin-bottom: 28px;
+      line-height: 1.5;
+    }
+
+    .links {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .link-btn {
+      display: block;
+      background-color: #1f2937;
+      color: #f8fafc;
+      text-decoration: none;
+      padding: 15px 20px;
+      border-radius: 12px;
+      border: 1px solid #374151;
+      font-weight: 600;
+      transition: transform 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .link-btn:hover {
+      background-color: #10b981;
+      color: #090d16;
+      border-color: #10b981;
+      transform: translateY(-2px);
+    }
+
+    footer {
+      margin-top: 32px;
+      font-size: 0.8rem;
+      color: #6b7280;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <img src="https://dicebear.com" alt="Profile Photo" class="avatar" />
+    <h1>Monika Kundrapu</h1>
+    <p class="bio">CS Student & Frontend Builder • Learning basic HTML, CSS & JavaScript one project at a time.</p>
+
+    <div class="links">
+      <a href="https://github.com" target="_blank" class="link-btn">💻 My GitHub Code</a>
+      <a href="https://linkedin.com" target="_blank" class="link-btn">💼 LinkedIn Profile</a>
+      <a href="https://leetcode.com" target="_blank" class="link-btn">🧩 Coding Practice</a>
+      <a href="https://instagram.com" target="_blank" class="link-btn">📸 Instagram</a>
+      <a href="mailto:aarav.dev@example.com" class="link-btn">✉️ Contact Me</a>
+    </div>
+
+    <footer>
+      <p>Monika Kundrapu • Built with HTML & CSS</p>
+    </footer>
+  </main>
+</body>
+</html>
